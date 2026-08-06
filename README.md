@@ -38,6 +38,3 @@ solar-pv-monitoring/
 │── dataset/
 │── requirements.txt
 ```
-
-## Author
-Jayaseelan
